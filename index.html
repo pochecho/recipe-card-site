@@ -12,6 +12,16 @@
         <h1>Weeknight Recipe Cards</h1>
         <p class="subtitle">A handful of simple dinners we keep coming back to.</p>
       </header>
+      <div class="search-bar">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Filter recipes by title…"
+          aria-label="Filter recipes by title"
+          autocomplete="off"
+        />
+        <button id="clear-search" class="clear-btn" aria-label="Clear search" hidden>×</button>
+      </div>
       <section id="recipes" class="grid" aria-live="polite"></section>
     </main>
     <script type="module" src="/src/main.js"></script>

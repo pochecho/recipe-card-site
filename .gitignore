@@ -2,3 +2,5 @@ node_modules/
 dist/
 build-info.json
 .DS_Store
+PLAN.md
+ipfs-upload.config.json
